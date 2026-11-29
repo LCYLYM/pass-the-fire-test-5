@@ -1,0 +1,21 @@
+{
+ "version": 1,
+ "hub": "LCYLYM/pass-the-fire",
+ "seed": "weekend-spark-test",
+ "base": "R-003",
+ "kind": "remix",
+ "title": "改成分享PPT大纲",
+ "by": "南风",
+ "form": "PPT",
+ "license": "CC BY 4.0",
+ "source": {
+  "branch": "main"
+ },
+ "issue": {
+  "host": "github",
+  "repo": "LCYLYM/pass-the-fire",
+  "number": 2
+ },
+ "base_commit": "93910ea56c2b2a5c0114654ba4368371f5d0d08e",
+ "id": null
+}
